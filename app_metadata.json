@@ -1,0 +1,100 @@
+{
+  "appgroup_id": "69b28f7047d687d24369c90b",
+  "appgroup_name": "Notizzettel",
+  "apps": {
+    "notiz": {
+      "app_id": "69b28f5fd99d88af4631b857",
+      "name": "Notiz",
+      "controls": {
+        "inhalt": {
+          "identifier": "inhalt",
+          "label": "Notizinhalt",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day (or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` (or `null`/`None`).\n\nFor example: `2000-02-29`.",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "titel": {
+          "identifier": "titel",
+          "label": "Titel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "kategorie_ref": {
+          "identifier": "kategorie_ref",
+          "label": "Kategorie",
+          "type": "applookup",
+          "subtype": "choice",
+          "fulltype": "applookup/choice",
+          "description": "A reference to a LivingApp record from the target lookup app 'Kategorien' with the id `69b291c9235b7bcaf68ab870` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/apps/69b291c9235b7bcaf68ab870/<record-id>` (or `null`/`None`).\n\nDisplayed as a combined ajax-powered search/select field in HTML pages.",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_app": "https://my.living-apps.de/rest/apps/69b291c9235b7bcaf68ab870"
+        }
+      }
+    },
+    "kategorien": {
+      "app_id": "69b291c9235b7bcaf68ab870",
+      "name": "Kategorien",
+      "controls": {
+        "kategorie_name": {
+          "identifier": "kategorie_name",
+          "label": "Kategoriename",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Notiz",
+      "Kategorien"
+    ]
+  }
+}
